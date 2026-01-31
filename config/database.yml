@@ -24,11 +24,8 @@ default: &default
 
 
 development:
-  <<: *default
+  <<: *default # This means "Use everything from default"
   database: smart_loan_recovery_development
-  username: postgres         # Your pgAdmin username
-  password: postgressetup30  # Your pgAdmin password
-  host: localhost
   # The specified database role being used to connect to PostgreSQL.
   # To create additional roles in PostgreSQL see `$ createuser --help`.
   # When left blank, PostgreSQL will use the default role. This is
